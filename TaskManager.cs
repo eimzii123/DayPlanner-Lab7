@@ -1,7 +1,8 @@
 public static class TaskManager
 {
-    public static void CompleteTask(TaskItem task)
+    public static bool CompleteTask(TaskItem task)
     {
         task.IsCompleted = true;
+        return true;
     }
 }
