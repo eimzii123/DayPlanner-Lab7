@@ -1,8 +1,10 @@
 public static class TaskManager
 {
+    // Отметка задачи как выполненной
     public static bool CompleteTask(TaskItem? task)
     {
-        if (task == null)
+        // Проверка существования и статуса задачи
+        if (task == null || task.IsCompleted)
         {
             return false;
         }
